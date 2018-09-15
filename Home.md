@@ -7,7 +7,8 @@ Command:networkctl
         started are not removed, and static configuration applied by networkd is not removed when networkd exits. 
         Dynamic configuration applied by networkd may also optionally be left in place on shutdown. This ensures 
         restarting networkd does not cut the network connection, and, in particular,that it is safe to transition 
-        between the initrd and the real root,and back.
+        between the initrd and the real root,and back. Basically networkctl is a frontend to systemd-networkd 
+        services.
 Options:
         -a --all
            Show all links with status.
