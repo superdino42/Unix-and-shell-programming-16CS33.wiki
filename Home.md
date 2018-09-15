@@ -12,7 +12,7 @@ Options:
         -a --all
            Show all links with status.
 
-        -h, --help
+        -h --help
            Print a short help text and exit.
 
 
